@@ -1,0 +1,6 @@
+{
+  "name": "PatternBank",
+  "description": "Offline-first mobile UI pattern library and design reference tool featuring 50 curated portrait and landscape patterns, local tagging, JSON import/export, and the complete Kotlin Jetpack Compose Room source codebase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
